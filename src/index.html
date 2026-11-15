@@ -1,13 +1,41 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>EduSphereLMS</title>
-  <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-</head>
-<body>
-  <app-root></app-root>
-</body>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>EduSphere — Tu espacio para aprender</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explora 160 cursos de tecnología, organiza tus apuntes y construye tu próxima idea. Un proyecto de Josmer Bertel Calle."
+    />
+    <meta name="theme-color" content="#365df5" />
+    <link rel="icon" type="image/svg+xml" href="/edusphere.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('edusphere:v2') || '{}');
+        document.documentElement.dataset.theme = s.theme === 'dark' ? 'dark' : 'light';
+        document.documentElement.lang = s.lang === 'en' ? 'en' : 'es';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <app-root
+      ><div
+        style="
+          min-height: 100vh;
+          display: grid;
+          place-items: center;
+          font: 16px Arial;
+          color: #365df5;
+          background: #f6f7fb;
+        "
+      >
+        EduSphere · Abriendo tu espacio…
+      </div></app-root
+    >
+    <noscript>Activa JavaScript para abrir tu espacio de aprendizaje.</noscript>
+  </body>
 </html>

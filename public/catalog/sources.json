@@ -1,0 +1,970 @@
+{
+  "generatedAt": "2026-11-15T19:49:18.239Z",
+  "sources": [
+    "https://learn.microsoft.com/training/",
+    "https://www.freecodecamp.org/learn/"
+  ],
+  "rejected": [],
+  "courses": [
+    {
+      "id": "angular",
+      "category": "Frontend",
+      "source": "https://angular.dev/tutorials/learn-angular/1-components-in-angular",
+      "lessons": 20
+    },
+    {
+      "id": "tailwind",
+      "category": "Frontend",
+      "source": "https://tailwindcss.com/docs/installation",
+      "lessons": 21
+    },
+    {
+      "id": "typescript",
+      "category": "Lenguajes",
+      "source": "https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html",
+      "lessons": 20
+    },
+    {
+      "id": "rxjs",
+      "category": "Frontend",
+      "source": "https://rxjs.dev/guide/overview",
+      "lessons": 20
+    },
+    {
+      "id": "nodejs",
+      "category": "Backend",
+      "source": "https://nodejs.org/learn/getting-started/introduction-to-nodejs",
+      "lessons": 20
+    },
+    {
+      "id": "docker",
+      "category": "DevOps",
+      "source": "https://docs.docker.com/get-started/",
+      "lessons": 20
+    },
+    {
+      "id": "fcc-basic-html-and-html5",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/",
+      "lessons": 28
+    },
+    {
+      "id": "fcc-basic-css",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/responsive-web-design/basic-css/",
+      "lessons": 44
+    },
+    {
+      "id": "fcc-applied-visual-design",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/responsive-web-design/applied-visual-design/",
+      "lessons": 52
+    },
+    {
+      "id": "fcc-applied-accessibility",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/responsive-web-design/applied-accessibility/",
+      "lessons": 22
+    },
+    {
+      "id": "fcc-css-grid",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/responsive-web-design/css-grid/",
+      "lessons": 22
+    },
+    {
+      "id": "fcc-bootstrap",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/front-end-development-libraries/bootstrap/",
+      "lessons": 31
+    },
+    {
+      "id": "fcc-react",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/front-end-development-libraries/react/",
+      "lessons": 47
+    },
+    {
+      "id": "fcc-learn-html-by-building-a-cat-photo-app",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/",
+      "lessons": 71
+    },
+    {
+      "id": "fcc-learn-basic-css-by-building-a-cafe-menu",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-basic-css-by-building-a-cafe-menu/",
+      "lessons": 91
+    },
+    {
+      "id": "fcc-learn-css-colors-by-building-a-set-of-colored-markers",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-css-colors-by-building-a-set-of-colored-markers/",
+      "lessons": 94
+    },
+    {
+      "id": "fcc-learn-html-forms-by-building-a-registration-form",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-forms-by-building-a-registration-form/",
+      "lessons": 65
+    },
+    {
+      "id": "fcc-learn-css-flexbox-by-building-a-photo-gallery",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-css-flexbox-by-building-a-photo-gallery/",
+      "lessons": 24
+    },
+    {
+      "id": "fcc-learn-typography-by-building-a-nutrition-label",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-typography-by-building-a-nutrition-label/",
+      "lessons": 68
+    },
+    {
+      "id": "fcc-learn-more-about-css-pseudo-selectors-by-building-a-balance-sheet",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-more-about-css-pseudo-selectors-by-building-a-balance-sheet/",
+      "lessons": 66
+    },
+    {
+      "id": "fcc-learn-responsive-web-design-by-building-a-piano",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-responsive-web-design-by-building-a-piano/",
+      "lessons": 33
+    },
+    {
+      "id": "fcc-learn-css-variables-by-building-a-city-skyline",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-css-variables-by-building-a-city-skyline/",
+      "lessons": 118
+    },
+    {
+      "id": "fcc-learn-css-animation-by-building-a-ferris-wheel",
+      "category": "Frontend",
+      "source": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-css-animation-by-building-a-ferris-wheel/",
+      "lessons": 29
+    },
+    {
+      "id": "fcc-basic-javascript",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/",
+      "lessons": 113
+    },
+    {
+      "id": "fcc-es6",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/",
+      "lessons": 29
+    },
+    {
+      "id": "fcc-regular-expressions",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/regular-expressions/",
+      "lessons": 33
+    },
+    {
+      "id": "fcc-basic-data-structures",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/",
+      "lessons": 20
+    },
+    {
+      "id": "fcc-object-oriented-programming",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/",
+      "lessons": 26
+    },
+    {
+      "id": "fcc-functional-programming",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/functional-programming/",
+      "lessons": 24
+    },
+    {
+      "id": "fcc-intermediate-algorithm-scripting",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/intermediate-algorithm-scripting/",
+      "lessons": 21
+    },
+    {
+      "id": "fcc-learn-string-manipulation-by-building-a-cipher",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-string-manipulation-by-building-a-cipher/",
+      "lessons": 96
+    },
+    {
+      "id": "fcc-learn-how-to-work-with-numbers-and-strings-by-implementing-the-luhn-algorithm",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-how-to-work-with-numbers-and-strings-by-implementing-the-luhn-algorithm/",
+      "lessons": 35
+    },
+    {
+      "id": "fcc-learn-lambda-functions-by-building-an-expense-tracker",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-lambda-functions-by-building-an-expense-tracker/",
+      "lessons": 52
+    },
+    {
+      "id": "fcc-learn-list-comprehension-by-building-a-case-converter-program",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-list-comprehension-by-building-a-case-converter-program/",
+      "lessons": 23
+    },
+    {
+      "id": "fcc-learn-the-bisection-method-by-finding-the-square-root-of-a-number",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-the-bisection-method-by-finding-the-square-root-of-a-number/",
+      "lessons": 21
+    },
+    {
+      "id": "fcc-learn-regular-expressions-by-building-a-password-generator",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-regular-expressions-by-building-a-password-generator/",
+      "lessons": 72
+    },
+    {
+      "id": "fcc-learn-algorithm-design-by-building-a-shortest-path-algorithm",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-algorithm-design-by-building-a-shortest-path-algorithm/",
+      "lessons": 59
+    },
+    {
+      "id": "fcc-learn-recursion-by-solving-the-tower-of-hanoi-puzzle",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-recursion-by-solving-the-tower-of-hanoi-puzzle/",
+      "lessons": 55
+    },
+    {
+      "id": "fcc-learn-data-structures-by-building-the-merge-sort-algorithm",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-data-structures-by-building-the-merge-sort-algorithm/",
+      "lessons": 33
+    },
+    {
+      "id": "fcc-learn-classes-and-objects-by-building-a-sudoku-solver",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-classes-and-objects-by-building-a-sudoku-solver/",
+      "lessons": 78
+    },
+    {
+      "id": "fcc-learn-tree-traversal-by-building-a-binary-search-tree",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-tree-traversal-by-building-a-binary-search-tree/",
+      "lessons": 62
+    },
+    {
+      "id": "fcc-learn-special-methods-by-building-a-vector-space",
+      "category": "Lenguajes",
+      "source": "https://www.freecodecamp.org/learn/scientific-computing-with-python/learn-special-methods-by-building-a-vector-space/",
+      "lessons": 77
+    },
+    {
+      "id": "fcc-quality-assurance-and-testing-with-chai",
+      "category": "Backend",
+      "source": "https://www.freecodecamp.org/learn/quality-assurance/quality-assurance-and-testing-with-chai/",
+      "lessons": 25
+    },
+    {
+      "id": "fcc-advanced-node-and-express",
+      "category": "Backend",
+      "source": "https://www.freecodecamp.org/learn/quality-assurance/advanced-node-and-express/",
+      "lessons": 22
+    },
+    {
+      "id": "ms-learn-aspnet-core-web-app",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/aspnet-core-web-app/",
+      "lessons": 38
+    },
+    {
+      "id": "ms-learn-aspnet-core-fundamentals",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/aspnet-core-fundamentals/",
+      "lessons": 33
+    },
+    {
+      "id": "ms-learn-best-practices-java-azure",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/best-practices-java-azure/",
+      "lessons": 34
+    },
+    {
+      "id": "ms-learn-dotnet-create-microservices-with-dotnet",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/create-microservices-with-dotnet/",
+      "lessons": 52
+    },
+    {
+      "id": "ms-learn-get-started-java-azure",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/get-started-java-azure/",
+      "lessons": 55
+    },
+    {
+      "id": "curated-serverless-functions",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/modules/build-backends-azure-functions/",
+      "lessons": 24
+    },
+    {
+      "id": "curated-api-management",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/modules/api-management/",
+      "lessons": 34
+    },
+    {
+      "id": "curated-app-service",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/modules/host-a-web-app-with-azure-app-service/",
+      "lessons": 46
+    },
+    {
+      "id": "curated-event-backends",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/modules/deploy-real-time-event-driven-app/",
+      "lessons": 32
+    },
+    {
+      "id": "ms-learn-wwl-extend-dataverse-code-azure",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/extend-dataverse-code-azure/",
+      "lessons": 42
+    },
+    {
+      "id": "ms-learn-dynamics-get-started-using-common-data-service",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/get-started-cds/",
+      "lessons": 60
+    },
+    {
+      "id": "ms-learn-dynamics-manage-permissions-and-administration-for-common-data-service",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/manage-permissions-administration-common-data-service/",
+      "lessons": 30
+    },
+    {
+      "id": "ms-learn-dynamics-use-application-development-business-central",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/use-application-development-business-central/",
+      "lessons": 45
+    },
+    {
+      "id": "ms-learn-dynamics-create-relationships-business-rules-calculations-and-rollups-in-common-data-service",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/create-relationships-common-data-service/",
+      "lessons": 23
+    },
+    {
+      "id": "ms-learn-m365-m365-msgraph-scenarios",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/m365-msgraph-scenarios/",
+      "lessons": 27
+    },
+    {
+      "id": "ms-learn-m365-m365-msgraph-toolkit",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/m365-msgraph-toolkit/",
+      "lessons": 25
+    },
+    {
+      "id": "ms-learn-m365-msgraph-dotnet-core-scenarios",
+      "category": "Backend",
+      "source": "https://learn.microsoft.com/en-us/training/paths/m365-msgraph-dotnet-core-scenarios/",
+      "lessons": 25
+    },
+    {
+      "id": "ms-learn-wwl-implement-security-through-pipeline-using-devops",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-security-through-pipeline-using-devops/",
+      "lessons": 61
+    },
+    {
+      "id": "ms-learn-wwl-manage-virtualization-containers-hybrid-environment",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/manage-virtualization-containers-hybrid-environment/",
+      "lessons": 75
+    },
+    {
+      "id": "ms-learn-wwl-deploy-manage-containers-azure-kubernetes-service",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/deploy-manage-containers-azure-kubernetes-service/",
+      "lessons": 61
+    },
+    {
+      "id": "ms-learn-github-github-administration-products-1",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/github-administration-products/",
+      "lessons": 30
+    },
+    {
+      "id": "ms-learn-github-foundations",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/github-foundations/",
+      "lessons": 57
+    },
+    {
+      "id": "ms-learn-deploy-manage-monitor-wincontainers-aks",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/deploy-manage-monitor-wincontainers-aks/",
+      "lessons": 43
+    },
+    {
+      "id": "ms-learn-az-400-manage-source-control",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/az-400-manage-source-control/",
+      "lessons": 81
+    },
+    {
+      "id": "ms-learn-wwl-devops-foundations-core-principles-practices",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/devops-foundations-core-principles-practices/",
+      "lessons": 43
+    },
+    {
+      "id": "ms-learn-wwl-azure-databricks-data-engineer-deploy-maintain-data-pipelines-workloads",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/azure-databricks-data-engineer-deploy-maintain-data-pipelines-workloads/",
+      "lessons": 37
+    },
+    {
+      "id": "ms-learn-wwl-designing-implementing-platform-engineering",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/designing-implementing-platform-engineering/",
+      "lessons": 44
+    },
+    {
+      "id": "ms-learn-wwl-deploy-manage-apps-azure-container-apps",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/deploy-manage-apps-azure-container-apps/",
+      "lessons": 35
+    },
+    {
+      "id": "ms-learn-wwl-automate-azure-load-testing-github",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/automate-azure-load-testing-github/",
+      "lessons": 24
+    },
+    {
+      "id": "ms-learn-github-copilot-2",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/gh-copilot-2/",
+      "lessons": 43
+    },
+    {
+      "id": "ms-learn-wwl-perform-code-maintenance-tasks-github-copilot-agent",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/perform-code-maintenance-tasks-github-copilot-agent/",
+      "lessons": 56
+    },
+    {
+      "id": "ms-learn-github-foundations-2",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/github-foundations-2/",
+      "lessons": 49
+    },
+    {
+      "id": "ms-learn-github-github-administration-products-2",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/github-admin-2/github-admin-2/",
+      "lessons": 39
+    },
+    {
+      "id": "ms-learn-manage-project-lifecycle-github",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/manage-project-lifecycle-github/",
+      "lessons": 34
+    },
+    {
+      "id": "ms-learn-github-github-advanced-security-2",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/github-advanced-security-2/",
+      "lessons": 34
+    },
+    {
+      "id": "ms-learn-wwl-describe-purpose-use-source-control",
+      "category": "DevOps",
+      "source": "https://learn.microsoft.com/en-us/training/paths/describe-purpose-use-source-control/",
+      "lessons": 23
+    },
+    {
+      "id": "ms-learn-wwl-design-implement-replication-strategy-cosmos-db-sql-api",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/design-implement-replication-strategy-cosmos-db-sql-api/",
+      "lessons": 26
+    },
+    {
+      "id": "ms-learn-wwl-develop-ai-solutions-azure-database-postgresql",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/develop-ai-solutions-azure-database-postgresql/",
+      "lessons": 27
+    },
+    {
+      "id": "ms-learn-wwl-implement-secure-environment-database-service",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-secure-environment-database-service/",
+      "lessons": 29
+    },
+    {
+      "id": "ms-learn-wwl-write-advanced-transact-sql-queries",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/write-advanced-transact-sql-queries/",
+      "lessons": 28
+    },
+    {
+      "id": "ms-learn-wwl-manage-microsoft-fabric-environment",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/manage-microsoft-fabric-environment/",
+      "lessons": 22
+    },
+    {
+      "id": "ms-learn-wwl-monitor-optimize-operational-resources-sql-server",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/monitor-optimize-operational-resources-sql-server/",
+      "lessons": 25
+    },
+    {
+      "id": "ms-learn-wwl-work-smarter-with-copilot-in-microsoft-fabric",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/work-smarter-with-copilot-in-microsoft-fabric/",
+      "lessons": 47
+    },
+    {
+      "id": "ms-learn-wwl-implement-data-science-machine-learning-fabric",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-data-science-machine-learning-fabric/",
+      "lessons": 45
+    },
+    {
+      "id": "ms-learn-wwl-explore-analytics-data-stores",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/explore-analytics-data-stores/",
+      "lessons": 39
+    },
+    {
+      "id": "ms-learn-wwl-design-transform-analytics-data",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/design-transform-analytics-data/",
+      "lessons": 39
+    },
+    {
+      "id": "ms-learn-wwl-automate-tasks-sql-server",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/automate-tasks-sql-server/",
+      "lessons": 23
+    },
+    {
+      "id": "ms-learn-wwl-integrate-azure-cosmos-db-sql-api-azure-services",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/integrate-azure-cosmos-db-sql-api-azure-services/",
+      "lessons": 22
+    },
+    {
+      "id": "ms-learn-wwl-migrating-cassandra-mongo-db-workloads-cosmos-db",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/migrate-cassandra-mongo-db-workloads-to-cosmos-db/",
+      "lessons": 24
+    },
+    {
+      "id": "ms-learn-azure-database-for-mysql",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/introduction-to-azure-database-for-mysql/",
+      "lessons": 25
+    },
+    {
+      "id": "ms-learn-wwl-develop-ai-solutions-azure-cosmos-db",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/develop-ai-solutions-azure-cosmos-db/",
+      "lessons": 24
+    },
+    {
+      "id": "ms-learn-wwl-explore-sql-server-capabilities",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/explore-sql-server-capabilities/",
+      "lessons": 41
+    },
+    {
+      "id": "ms-learn-wwl-implement-ai-capabilities-database-solutions",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-ai-capabilities-database-solutions/",
+      "lessons": 25
+    },
+    {
+      "id": "ms-learn-wwl-plan-implement-azure-cosmos-db-sql-api",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/plan-implement-azure-cosmos-db-sql-api/",
+      "lessons": 25
+    },
+    {
+      "id": "ms-learn-wwl-explore-real-time-analytics-microsoft-fabric",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/explore-real-time-analytics-microsoft-fabric/",
+      "lessons": 38
+    },
+    {
+      "id": "ms-learn-wwl-secure-optimize-deploy-azure-cosmos-db-solutions",
+      "category": "Datos",
+      "source": "https://learn.microsoft.com/en-us/training/paths/secure-optimize-deploy-azure-cosmos-db-solutions/",
+      "lessons": 60
+    },
+    {
+      "id": "ms-learn-wwl-microsoft-ai",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/microsoft-ai/",
+      "lessons": 24
+    },
+    {
+      "id": "ms-learn-wwl-develop-computer-vision-with-foundry",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/develop-computer-vision-with-foundry/",
+      "lessons": 26
+    },
+    {
+      "id": "ms-learn-wwl-integrate-backend-services-ai-solutions",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/integrate-backend-services-ai-solutions/",
+      "lessons": 43
+    },
+    {
+      "id": "ms-learn-wwl-deploy-govern-agentic-ai-solutions-azure",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/",
+      "lessons": 31
+    },
+    {
+      "id": "ms-learn-wwl-architect-production-grade-multi-agent-ai-solutions",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/aaai-1-architect-production-grade-multi-agent-ai-solutions/",
+      "lessons": 33
+    },
+    {
+      "id": "ms-learn-wwl-create-machine-learn-models",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/create-machine-learn-models/",
+      "lessons": 52
+    },
+    {
+      "id": "ms-learn-wwl-develop-generative-ai-apps",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/develop-generative-ai-apps/",
+      "lessons": 51
+    },
+    {
+      "id": "ms-learn-ai-technical-concepts",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/ai-concepts/",
+      "lessons": 55
+    },
+    {
+      "id": "ms-learn-wwl-monitor-evaluate-operate-multi-agent-ai-solutions-azure",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/aaai-4-monitor-evaluate-operate-multi-agent-ai-solutions-azure/",
+      "lessons": 35
+    },
+    {
+      "id": "ms-learn-wwl-build-first-machine-operations-workflow",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/build-first-machine-operations-workflow/",
+      "lessons": 60
+    },
+    {
+      "id": "ms-learn-maximize-cost-efficiency-ai-agents",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/maximize-cost-efficiency-ai-agents/",
+      "lessons": 39
+    },
+    {
+      "id": "ms-learn-wwl-develop-language-solutions-azure-ai",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/develop-language-solutions-azure-ai/",
+      "lessons": 50
+    },
+    {
+      "id": "ms-learn-wwl-operationalize-gen-ai-apps",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/operationalize-gen-ai-apps/",
+      "lessons": 58
+    },
+    {
+      "id": "ms-learn-wwl-build-operate-machine-learning-solutions-azure-databricks",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/build-operate-machine-learning-solutions-azure-databricks/",
+      "lessons": 62
+    },
+    {
+      "id": "ms-learn-wwl-introduction-machine-learn-operations",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/introduction-machine-learn-operations/",
+      "lessons": 24
+    },
+    {
+      "id": "ms-learn-wwl-optimize-devops-ai-agents-azure",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/optimize-devops-ai-agents-azure/",
+      "lessons": 72
+    },
+    {
+      "id": "ms-learn-wwl-build-ai-apps-azure-database-postgresql",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/build-ai-apps-azure-database-postgresql/",
+      "lessons": 56
+    },
+    {
+      "id": "ms-learn-wwl-execute-queries-azure-cosmos-db-sql-api",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/execute-queries-azure-cosmos-db-sql-api/",
+      "lessons": 30
+    },
+    {
+      "id": "ms-learn-wwl-develop-ai-agents-azure",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/develop-ai-agents-azure/",
+      "lessons": 86
+    },
+    {
+      "id": "ms-learn-wwl-implement-ai-models-microsoft-power-platform-ai-builder",
+      "category": "Inteligencia artificial",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-ai-models-microsoft-power-platform-ai-builder/",
+      "lessons": 35
+    },
+    {
+      "id": "ms-learn-wwl-sc-200-perform-threat-hunting-azure-sentinel",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/sc-200-perform-threat-hunting-azure-sentinel/",
+      "lessons": 25
+    },
+    {
+      "id": "ms-learn-wwl-sc-200-create-detections-perform-investigations-azure-sentinel",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/sc-200-create-detections-perform-investigations-azure-sentinel/",
+      "lessons": 56
+    },
+    {
+      "id": "ms-learn-wwl-enhance-endpoint-security-microsoft-intune-copilot",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/enhance-endpoint-security-microsoft-intune-copilot/",
+      "lessons": 41
+    },
+    {
+      "id": "ms-learn-wwl-deploy-operate-security-copilot",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/deploy-operate-security-copilot/",
+      "lessons": 23
+    },
+    {
+      "id": "ms-learn-wwl-implement-ai-security",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-ai-security/",
+      "lessons": 57
+    },
+    {
+      "id": "ms-learn-wwl-az-400-implement-security-validate-code-basescompliance",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/az-400-implement-security-validate-code-bases-compliance/",
+      "lessons": 42
+    },
+    {
+      "id": "ms-learn-wwl-sc-100-design-security-solutions-infrastructure",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/sc-100-design-security-solutions-infrastructure/",
+      "lessons": 44
+    },
+    {
+      "id": "ms-learn-wwl-secure-windows-server-premises-hybrid-infrastructures",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/secure-windows-server-premises-hybrid-infrastructures/",
+      "lessons": 66
+    },
+    {
+      "id": "ms-learn-defender-iot-deploy-ot-monitoring",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/defender-iot-deploy-ot-monitoring/",
+      "lessons": 35
+    },
+    {
+      "id": "ms-learn-wwl-server-vm-security",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/server-vm-security/",
+      "lessons": 43
+    },
+    {
+      "id": "ms-learn-wwl-manage-security-posture-defender-cloud",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/manage-security-posture-defender-cloud/",
+      "lessons": 43
+    },
+    {
+      "id": "ms-learn-wwl-implement-activity-event-collection-sentinel",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-activity-event-collection-sentinel/",
+      "lessons": 55
+    },
+    {
+      "id": "ms-learn-wwl-secure-networking",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/secure-networking/",
+      "lessons": 35
+    },
+    {
+      "id": "ms-learn-wwl-sc-200-configure-your-azure-sentinel-environment",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/sc-200-configure-azure-sentinel-environment/",
+      "lessons": 42
+    },
+    {
+      "id": "ms-learn-wwl-purview-implement-information-protection",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/purview-implement-information-protection/",
+      "lessons": 73
+    },
+    {
+      "id": "ms-learn-wwl-implement-windows-server-iaas-vm-identity",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-windows-server-iaas-virtual-machine-identity/",
+      "lessons": 22
+    },
+    {
+      "id": "ms-learn-wwl-secure-application-platform-services",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/secure-application-platform-services/",
+      "lessons": 39
+    },
+    {
+      "id": "ms-learn-wwl-configure-manage-entitlement-microsoft-entra-id",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/configure-manage-entitlement-microsoft-entra-id/",
+      "lessons": 40
+    },
+    {
+      "id": "ms-learn-wwl-sc-200-mitigate-threats-using-azure-defender",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-azure-defender/",
+      "lessons": 48
+    },
+    {
+      "id": "ms-learn-wwl-implement-azure-storage-security",
+      "category": "Seguridad",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-azure-storage-security/",
+      "lessons": 29
+    },
+    {
+      "id": "ms-learn-wwl-deploy-administer-linux-virtual-machines-azure",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/deploy-administer-linux-virtual-machines-azure/",
+      "lessons": 40
+    },
+    {
+      "id": "ms-learn-wwl-designing-implementing-microsoft-azure-networking-solutions-az-700",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/design-implement-microsoft-azure-networking-solutions-az-700/",
+      "lessons": 68
+    },
+    {
+      "id": "ms-learn-wwl-azure-databricks-data-engineer-setup-configure-environment",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/azure-databricks-data-engineer-set-up-configure-environment/",
+      "lessons": 46
+    },
+    {
+      "id": "ms-learn-wwl-azure-support-engineer-for-connectivity-specialty",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/azure-support-engineer-for-connectivity-specialty/",
+      "lessons": 70
+    },
+    {
+      "id": "ms-learn-wwl-migrate-sap-workloads-to-azure",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/migrate-sap-workloads-to-azure/",
+      "lessons": 31
+    },
+    {
+      "id": "ms-learn-wwl-describe-governmental-cloud-strategy",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/describe-governmental-cloud-strategy/",
+      "lessons": 47
+    },
+    {
+      "id": "ms-learn-azure-run-high-performance-computing-applications-azure",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/run-high-performance-computing-applications-azure/",
+      "lessons": 42
+    },
+    {
+      "id": "ms-learn-wwl-azure-databricks-data-engineer-prepare-process-data",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/azure-databricks-data-engineer-prepare-process-data/",
+      "lessons": 44
+    },
+    {
+      "id": "ms-learn-az-104-manage-identities-governance",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/",
+      "lessons": 51
+    },
+    {
+      "id": "ms-learn-migrate-windows-server-workloads-azure",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/migrate-windows-server-workloads-azure/",
+      "lessons": 28
+    },
+    {
+      "id": "ms-learn-wwl-get-started-sovereignty",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/get-started-sovereignty/",
+      "lessons": 30
+    },
+    {
+      "id": "ms-learn-run-vmware-workloads-azure-vmware-solution",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/run-vmware-workloads-azure-vmware-solution/",
+      "lessons": 46
+    },
+    {
+      "id": "ms-learn-data-ai-implement-data-streaming-with-asa",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-data-streaming-with-asa/",
+      "lessons": 22
+    },
+    {
+      "id": "ms-learn-extract-insights-visual-data-azure",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/insight-visual-data/",
+      "lessons": 57
+    },
+    {
+      "id": "ms-learn-az-104-manage-virtual-networks",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-virtual-networks/",
+      "lessons": 60
+    },
+    {
+      "id": "ms-learn-wwl-implement-windows-server-hybrid-cloud-infrastructure",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/implement-windows-server-hybrid-cloud-infrastructure/",
+      "lessons": 63
+    },
+    {
+      "id": "ms-learn-wwl-microsoft-azure-architect-design-prerequisites",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-architect-design-prerequisites/",
+      "lessons": 51
+    },
+    {
+      "id": "ms-learn-wwl-overview-of-azure-stack-hub",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/overview-of-azure-stack-hub/",
+      "lessons": 30
+    },
+    {
+      "id": "ms-learn-wwl-manage-user-environments-apps",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/manage-user-environments-apps/",
+      "lessons": 31
+    },
+    {
+      "id": "ms-learn-wwl-secure-azure-using-microsoft-defender-cloud-sentinel",
+      "category": "Cloud",
+      "source": "https://learn.microsoft.com/en-us/training/paths/secure-azure-using-microsoft-defender-cloud-sentinel/",
+      "lessons": 74
+    }
+  ]
+}
